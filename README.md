@@ -12,7 +12,7 @@ O projeto consiste na modelagem e implementação de um banco de dados para gere
 
 [link do YouTube]
 
----
+https://www.youtube.com/watch?v=US75BraO-JE
 
 ## Entregas
 
